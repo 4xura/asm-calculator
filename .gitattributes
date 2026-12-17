@@ -1,0 +1,2 @@
+# The resource compiler embeds the manifest verbatim. Keep its checksum stable.
+assets/app.manifest -text whitespace=cr-at-eol

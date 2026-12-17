@@ -1,0 +1,8 @@
+/target/
+/bin/
+/dist/
+__pycache__/
+*.pyc
+*.pdb
+.vs/
+*.user
