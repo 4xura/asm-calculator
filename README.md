@@ -2,7 +2,7 @@
 
 # ASM Calculator
 
-ASM Calculator is a portable x86 and ARM calculator for Windows, written in Rust with a native Win32 interface. Inspect CPU flags and branch conditions, convert numbers in any base from 2 to 36, and edit individual bits in 32-bit or 64-bit values.
+ASM Calculator is a portable Windows tool for evaluating 32-bit and 64-bit x86 and ARM instructions. Inspect CPU flags and branch conditions, convert numbers in any base from 2 to 36, and edit individual bits.
 
 ## Get started
 
@@ -10,9 +10,9 @@ ASM Calculator is a portable x86 and ARM calculator for Windows, written in Rust
 
 **[Download for Windows x64](https://github.com/4xura/asm-calculator/releases/download/v1.1.0/asm-calculator-1.1.0-windows-x64.zip)** · [Release notes](https://github.com/4xura/asm-calculator/releases/tag/v1.1.0) · [SHA-256 checksums](https://github.com/4xura/asm-calculator/releases/download/v1.1.0/SHA256SUMS.txt)
 
-Extract the ZIP and open `AsmCalculator.exe`. The app runs offline on Windows 10 (version 1607 or later) or Windows 11. You can copy the executable anywhere. No installer or separate runtime is required.
+Extract the ZIP and open `AsmCalculator.exe`. The app runs offline on Windows 10 (version 1607 or later) or Windows 11. The executable runs without installation.
 
-The [full project archive](https://github.com/4xura/asm-calculator/releases/download/v1.1.0/asm-calculator-1.1.0-project.zip) includes the same executable in `bin\`, the Rust source, and the test suite. [Build from source](docs/build.md) · [Verify the executable](VALIDATION.md#release-checksum)
+The [full project archive](https://github.com/4xura/asm-calculator/releases/download/v1.1.0/asm-calculator-1.1.0-project.zip) includes the same executable in `bin\`, the source code, and the test suite. [Build from source](docs/build.md) · [Verify the executable](VALIDATION.md#release-checksum)
 
 ## 1. Read the result and flags
 
